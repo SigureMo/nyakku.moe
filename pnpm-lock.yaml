@@ -301,8 +301,8 @@ importers:
         specifier: ^1.11.0
         version: 1.11.0(@emnapi/runtime@2.0.0-beta.2)(typescript@7.0.2)
       '@rollup/plugin-yaml':
-        specifier: ^5.0.1
-        version: 5.0.1(rollup@2.79.2)
+        specifier: ^5.1.0
+        version: 5.1.0(rollup@2.79.2)
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.1(@types/node@25.9.2)(jiti@2.7.0)(stylus@0.64.0(supports-color@7.2.0))(terser@5.46.0)(yaml@2.9.1))
@@ -2024,11 +2024,11 @@ packages:
     peerDependencies:
       rollup: ^1.20.0||^2.0.0
 
-  '@rollup/plugin-yaml@5.0.1':
-    resolution: {integrity: sha512-oslHUtWi3Zepyx0IiZ3BBwc4PI1B1PUbkpBom+0w91UHuY0EVUIrGkrHfwW1reHzVOsTtkGj5z/Dx7jhguzP2g==}
+  '@rollup/plugin-yaml@5.1.0':
+    resolution: {integrity: sha512-PtZSpZ8+v6G2de5md+dlPxiKsa6uZowdUPRISBFyMQl3SpcnnC3z7YspA8hGj0j+vUjVK51/u5MqnNN3XuXBog==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^2.78.0||^3.0.0||^4.0.0
+      rollup: ^2.78.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -2043,11 +2043,11 @@ packages:
     resolution: {integrity: sha512-iKnFXr7NkdZAIHiIWE+BX5ULi/ucVFYWD6TbAV+rZctiRTY2PL6tsIKhoIOaoskiWAkgu+VsbXgUVDNLHf+InQ==}
     engines: {node: '>= 8.0.0'}
 
-  '@rollup/pluginutils@5.3.0':
-    resolution: {integrity: sha512-5EdhGZtnu3V88ces7s53hhfK5KSASnJZv8Lulpc04cWO3REESroJXg73DFsOmgbU2BhwV0E20bu2IDZb3VKW4Q==}
+  '@rollup/pluginutils@5.6.0':
+    resolution: {integrity: sha512-sHGIxCuydUbd2Rr3eg5TQqXSIA5Gi7esaC0T+v1Wr4n2jbJMXb9r133pRajV+5HM3dgr0bJIQQPO6ZxXabFTYQ==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -7496,9 +7496,9 @@ snapshots:
       resolve: 1.22.11
       rollup: 2.79.2
 
-  '@rollup/plugin-yaml@5.0.1(rollup@2.79.2)':
+  '@rollup/plugin-yaml@5.1.0(rollup@2.79.2)':
     dependencies:
-      '@rollup/pluginutils': 5.3.0(rollup@2.79.2)
+      '@rollup/pluginutils': 5.6.0(rollup@2.79.2)
       js-yaml: 4.1.1
       tosource: 2.0.0-alpha.3
     optionalDependencies:
@@ -7516,7 +7516,7 @@ snapshots:
       estree-walker: 2.0.2
       picomatch: 2.3.2
 
-  '@rollup/pluginutils@5.3.0(rollup@2.79.2)':
+  '@rollup/pluginutils@5.6.0(rollup@2.79.2)':
     dependencies:
       '@types/estree': 1.0.9
       estree-walker: 2.0.2
